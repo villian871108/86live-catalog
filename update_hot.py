@@ -22,9 +22,12 @@ IDX = SITE / 'index.html'
 DATA = SITE / 'data'
 N_ROW = 8
 WEB_PREFIX = ('M', 'T')  # website-order code prefixes (Makro, Tofu)
-# Codes taken down from the site (2026-11-02): Makro M+digits (backup site_makro_removed_20261102.json)
-# and Tofu T+digits (backup site_t_removed_20261102.json). Never show them in TOP rows / badges.
-HIDDEN = re.compile(r'^(M|T)\d+$')
+# Codes taken down from the site:
+#   2026-11-02 Makro M+digits (backup /workspace/site_makro_removed_20261102.json)
+#   2026-11-02 Tofu T+digits (backup /workspace/site_t_removed_20261102.json)
+#   2026-11-20 clothing X+digits / ZZ+digits (backup /workspace/site_clothing_removed_20261120.json)
+# Never show them in TOP rows / badges.
+HIDDEN = re.compile(r'^(M|T|X|ZZ)\d+$')
 
 def site_codes(h):
     L = h[h.find('<div id="list">'):]
