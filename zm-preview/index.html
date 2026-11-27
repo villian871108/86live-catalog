@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZM 商品视频 | 86 LIVE MALL</title>
+<style>
+/* Reused from 86livemall.com homepage (top bar, tabs, banner, 直播场 .rp, bottom nav) */
+*{box-sizing:border-box}
+body{margin:0;background:#f4f4f4;font-family:-apple-system,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#222;padding-bottom:70px}
+a{color:inherit;text-decoration:none}
+.pv{background:#222;color:#fff;font-size:12px;text-align:center;padding:4px}
+.top{background:linear-gradient(180deg,#5b3c9a,#8a4fb8 45%,#ec7a9c 80%,#f4f4f4);padding:10px 12px 14px;position:sticky;top:0;z-index:50}
+.lg{display:flex;align-items:center;gap:8px;color:#fff;font-weight:800;font-size:19px}
+.lg b{background:#fff;color:#6b46b0;border-radius:8px;padding:1px 6px}
+.lgi{width:38px;height:38px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.2);object-fit:cover}
+.tabs{display:flex;gap:18px;overflow-x:auto;margin:8px 0;color:#fff;font-size:16px;white-space:nowrap}
+.tabs a.on{font-weight:800;font-size:18px;border-bottom:3px solid #fff}
+.sb{display:flex;background:#fff;border:2px solid #ec7a9c;border-radius:22px;overflow:hidden}
+.sb input{flex:1;border:0;padding:9px 14px;font-size:15px;outline:0;min-width:0}
+.sb button{background:linear-gradient(90deg,#f29bb0,#e0527f);color:#fff;border:0;border-radius:18px;margin:3px;padding:0 20px;font-size:15px;font-weight:700}
+.ban{background:linear-gradient(100deg,#f3ecff,#fde8f0);color:#4a3380;border:1px solid #e6d9fb;border-radius:10px;padding:7px 11px;margin:10px 12px 4px;display:block;font-size:12px}
+.ban .nt{font-size:13px;font-weight:700;color:#6b46b0;margin-bottom:2px}
+.ban .nl{line-height:1.5}
+.ban b{color:#d14b7d}
+/* 直播场 panel — reused exactly, plus thumbnail-on-the-left for product rows */
+.rp{margin:10px 12px 4px;padding:10px;border-radius:14px;background:linear-gradient(135deg,#f6ecff,#ffe9f2)}
+.rp h3{margin:0;font-size:15px;color:#7b2ff7}
+.rp small{display:block;color:#e8457c;font-size:12px;margin:2px 0 8px}
+.rp a{display:flex;align-items:center;gap:8px;margin:6px 0;padding:9px 11px;border-radius:11px;background:linear-gradient(90deg,#8e44ff,#e8457c);color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+.rp a i{font-style:normal}
+.rp a b{margin-left:auto;font-size:12px;opacity:.9;flex-shrink:0;white-space:nowrap}
+.rp a img.th,.rp a .th{width:56px;height:56px;border-radius:8px;object-fit:cover;background:#fff3;flex-shrink:0;border:2px solid rgba(255,255,255,.85)}
+.rp a .th.ph{display:flex;align-items:center;justify-content:center;font-size:11px;opacity:.9;border-style:dashed}
+.rp a .tx{flex:1;min-width:0;line-height:1.35}
+.rp a.todo{filter:grayscale(.25);opacity:.92}
+.miss{margin:8px 12px 16px;font-size:12px;color:#a33}
+.wrap{padding:0 0 16px}
+.bar{position:fixed;left:0;right:0;bottom:0;height:60px;background:#fff;border-top:1px solid #eee;display:flex;z-index:8000}
+.bar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;color:#333;position:relative;cursor:pointer}
+.bar a i{font-style:normal;font-size:22px;line-height:1.1}
+.bar a.on{color:#6b46b0;font-weight:700}
+footer{text-align:center;color:#888;font-size:12px;padding:16px 12px 8px}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="lg"><img class="lgi" src="img/logo86_sm.webp" alt="86 LIVE MALL logo" width="38" height="38"><b>86</b> LIVE MALL</div>
+  <nav class="tabs">
+    <a href="#">推荐</a>
+    <a href="#zmvids">商品</a>
+    <a class="on" href="#zmvids">🎬 ZM 商品视频</a>
+    <a href="#lives">直播</a>
+  </nav>
+  <form class="sb" onsubmit="event.preventDefault()">
+    <input type="search" placeholder="搜索产品名称或编号，如 ZM01" disabled>
+    <button type="button" disabled>搜索</button>
+  </form>
+</div>
+<div class="wrap">
+  <div class="ban">
+    <div class="nt">📢 怎么下单</div>
+    <div class="nl">点击商品打开 <b>Facebook Reel</b>，看视频后直接在留言区下单。</div>
+    <div class="nl">Watch the Reel, then comment under the video to order.</div>
+  </div>
+  <section id="zmvids" class="rp">
+    <h3>🎬 ZM 商品视频</h3>
+    <small>点击按钮会打开 Facebook Reel，在视频下方留言下单 · Click to watch the Reel and comment to order</small>
+    <a href="https://www.facebook.com/reel/1458097056449931" target="_blank" rel="noopener"><img class="th" src="img/ZM01.webp" alt="ZM01"><span class="tx"><i></i>▶️ ZM01 Pantene 胶原修护安瓶 · RM10.80</span><b>看视频下单 ›</b></a><a href="https://www.facebook.com/reel/1458099366449700" target="_blank" rel="noopener"><img class="th" src="img/ZM02.webp" alt="ZM02"><span class="tx"><i></i>▶️ ZM02 生姜肥皂 · RM8</span><b>看视频下单 ›</b></a><a href="https://www.facebook.com/reel/1458100976449539" target="_blank" rel="noopener"><img class="th" src="img/ZM03.webp" alt="ZM03"><span class="tx"><i></i>▶️ ZM03 dmp Kids ORGANIC 儿童冲凉露 · RM22</span><b>看视频下单 ›</b></a><a href="https://www.facebook.com/reel/1458251033101200" target="_blank" rel="noopener"><img class="th" src="img/ZM04.webp" alt="ZM04"><span class="tx"><i></i>▶️ ZM04 Sofy Cooling Fresh 卫生棉（23cm 3片） · RM4</span><b>看视频下单 ›</b></a><a href="https://www.facebook.com/reel/1530230382497405" target="_blank" rel="noopener"><img class="th" src="img/ZM09.webp" alt="ZM09"><span class="tx"><i></i>▶️ ZM09 冰凉感护垫（迷你16片） · RM6</span><b>看视频下单 ›</b></a><a href="https://www.facebook.com/reel/1458272629765707" target="_blank" rel="noopener"><img class="th" src="img/ZM11.webp" alt="ZM11"><span class="tx"><i></i>▶️ ZM11 Oreo x Kuromi 圣诞限量铁盒 · RM25</span><b>看视频下单 ›</b></a><a href="https://www.facebook.com/reel/1458273906432246" target="_blank" rel="noopener"><img class="th" src="img/ZM12.webp" alt="ZM12"><span class="tx"><i></i>▶️ ZM12 Nissin TOMYUM面（红色酸辣） · RM12</span><b>看视频下单 ›</b></a><a href="https://www.facebook.com/reel/1458274829765487" target="_blank" rel="noopener"><img class="th" src="img/ZM14.webp" alt="ZM14"><span class="tx"><i></i>▶️ ZM14 日式豚骨拉面（豚骨） · RM12.80</span><b>看视频下单 ›</b></a><a href="https://www.facebook.com/reel/1458278329765137" target="_blank" rel="noopener"><img class="th" src="img/ZM15.webp" alt="ZM15"><span class="tx"><i></i>▶️ ZM15 OK面（粉色包装） · RM12.80</span><b>看视频下单 ›</b></a><a href="https://www.facebook.com/reel/1458279343098369" target="_blank" rel="noopener"><img class="th" src="img/ZM17.webp" alt="ZM17"><span class="tx"><i></i>▶️ ZM17 OK面 辣系列（黑色包装） · RM12.80</span><b>看视频下单 ›</b></a>
+  </section>
+  
+  <footer>🚚 西马邮费 RM10｜东马 RM30（超过2kg慢邮）任买<br>© 86 LIVE MALL (M) SDN. BHD. · 试看样板</footer>
+</div>
+<nav class="bar">
+  <a href="/"><i>🏠</i>首页</a>
+  <a class="on" href="#zmvids"><i>🎬</i>ZM视频</a>
+  <a href="#zmvids"><i>☰</i>分类</a>
+  <a href="#zmvids"><i>🛒</i>购物车</a>
+  <a href="#lives"><i>📺</i>直播</a>
+</nav>
+</body>
+</html>
