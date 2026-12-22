@@ -1,0 +1,47 @@
+{
+ "note": "86livemall.com 网站分类（2026-12-22 用户指定）：Talent 产品直接放「Talent 家」分类；Sisterhood 产品分 内衣 / 内搭 / 内裤。Sisterhood 用新 BS 编号（ZS01→BS01 … ZS32→BS32），等 BS 视频在 FB 发布后再上架。",
+ "categories": [
+  {
+   "id": "cat-talent",
+   "name": "Talent 家",
+   "products": [
+    "BT01",
+    "BT02",
+    "BT03",
+    "BT04",
+    "BT05",
+    "BT06",
+    "BT07",
+    "BT08",
+    "BT10",
+    "BT11",
+    "BT12",
+    "BT13",
+    "BT14",
+    "BT15",
+    "BT16"
+   ],
+   "pending": [
+    "BT09（待补 Reel 链接）"
+   ]
+  },
+  {
+   "id": "cat-ny",
+   "group": "Sisterhood",
+   "name": "内衣",
+   "products": []
+  },
+  {
+   "id": "cat-nd",
+   "group": "Sisterhood",
+   "name": "内搭",
+   "products": []
+  },
+  {
+   "id": "cat-nk",
+   "group": "Sisterhood",
+   "name": "内裤",
+   "products": []
+  }
+ ]
+}
