@@ -13,6 +13,7 @@
     "BT06",
     "BT07",
     "BT08",
+    "BT09",
     "BT10",
     "BT11",
     "BT12",
@@ -20,16 +21,15 @@
     "BT14",
     "BT15",
     "BT16"
-   ],
-   "pending": [
-    "BT09（待补 Reel 链接）"
    ]
   },
   {
    "id": "cat-ny",
    "group": "Sisterhood",
    "name": "内衣",
-   "products": []
+   "products": [
+    "BS01"
+   ]
   },
   {
    "id": "cat-nd",
